@@ -2,6 +2,9 @@
 ### Introduction:
 As part of my third year in Software Development for the module Data representation and querying, we were asked to develop an application built around MongoDB, Express, Angular, and Node.js (MEAN). For my application, I built a task manager application that allows the user to enter in a task name, date, priority of the task and a note.
 
+###  Running Applcation:
+After cloning run ' npm install @angular/cli' then run ng serve for a dev server. Navigate to http://localhost:4200/
+
 # User features:
  ## Create Task: 
 
