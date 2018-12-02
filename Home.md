@@ -41,10 +41,11 @@ As part of my third year in Software Development for the module Data representat
      - Update priority: task priority can be updated by selecting a radio button.
 
 ##  End User features
-
-
-
-
+##  Development
+    Angular         :  v7.1.0
+    Node Express    :  v4.16.4
+    Npm             :  v6.4.1
+    Mongoose        :  v5.3.14
 
 
 
